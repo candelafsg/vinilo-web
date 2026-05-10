@@ -1,0 +1,54 @@
+
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root{
+
+  --bg--color:#FEF3EE;
+  --txt-color: #242222;
+  --secondary-color: #E99079;
+
+  --font-khula: 'Khula', sans-serif;
+  --font-bitcount: 'Bitcount', sans-serif;
+
+  --font-size: 14px;
+}
+
+
+@font-face {
+  font-family: 'Khula';
+  src: url('/fonts/Khula-Light.ttf') format('truetype');
+  
+}
+
+
+@font-face {
+  font-family: 'Bitcount';
+  src: url('/fonts/Bitcount-regular.ttf') format('truetype');
+  
+}
+
+
+body{
+  background-color: var(--bg--color);
+  color: var(--txt-color);
+  font-family: var(--font-khula);
+  font-size: var(--font-size);
+}
+
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-bitcount);
+}
+
+
+.dark-mode {
+  --bg--color: #242222;
+  --txt-color: #FEF3EE;
+  --secondary-color: #E2F885;
+}
+
